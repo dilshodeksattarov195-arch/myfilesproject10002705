@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "emailcecrypt",
+        "uuid": 3719375,
+        "checksum": "4lyw02"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "production"
+    }
+}
